@@ -1,0 +1,99 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #0d0907;
+  }
+
+  html:not(.dark) ::-webkit-scrollbar-track {
+    background: #f9f2ec;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, #fb923c, #f97316, #7c3f1c);
+    border-radius: 9999px;
+  }
+}
+
+@layer utilities {
+  .glass-panel {
+    @apply bg-white/85 dark:bg-[#19110C]/80 backdrop-blur-xl border border-[#E7D8CC] dark:border-[#9A582D]/35 shadow-sm dark:shadow-none;
+  }
+
+  .glass-card {
+    @apply bg-white/95 dark:bg-[#160F0B]/80 backdrop-blur-xl border border-[#E7D8CC] dark:border-[#9A582D]/35 shadow-md dark:shadow-[0_20px_50px_-15px_rgba(8,4,2,0.85)];
+  }
+
+  .gradient-text {
+    @apply bg-gradient-to-r from-[#FDBA74] via-[#F97316] to-[#FB923C] bg-clip-text text-transparent;
+  }
+
+  .section-padding {
+    @apply pt-28 pb-20 px-4 sm:px-6 lg:px-8;
+  }
+
+  .grid-backdrop {
+    background-size: 52px 52px;
+    background-image:
+      linear-gradient(to right, rgba(249, 115, 22, 0.06) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(154, 88, 45, 0.07) 1px, transparent 1px);
+  }
+}
+
+@keyframes waveFlowSlow {
+  0% {
+    transform: translateX(0) translateY(0);
+  }
+  50% {
+    transform: translateX(-25%) translateY(8px);
+  }
+  100% {
+    transform: translateX(-50%) translateY(0);
+  }
+}
+
+@keyframes waveFlowReverse {
+  0% {
+    transform: translateX(-50%) translateY(0);
+  }
+  50% {
+    transform: translateX(-25%) translateY(-10px);
+  }
+  100% {
+    transform: translateX(0) translateY(0);
+  }
+}
+
+.animate-wave-slow {
+  animation: waveFlowSlow 18s ease-in-out infinite alternate;
+}
+
+.animate-wave-medium {
+  animation: waveFlowReverse 13s ease-in-out infinite alternate;
+}
+
+.animate-wave-fast {
+  animation: waveFlowSlow 9s ease-in-out infinite alternate;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-wave-slow,
+  .animate-wave-medium,
+  .animate-wave-fast {
+    animation: none;
+  }
+}

@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en" class="dark scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fikadu Indrias — Full-Stack Developer & Creative Digital Specialist</title>
+    <meta
+      name="description"
+      content="Portfolio of Fikadu Indrias — Computer Science student at Arba Minch University, Full-Stack Developer, Graphic Designer, Video Editor, AI Enthusiast, and Digital Marketing Specialist."
+    />
+    <meta
+      name="keywords"
+      content="Fikadu Indrias, Full-Stack Developer, React Developer, Node.js, NestJS, Graphic Design, Video Editing, Digital Marketing, AI Solutions, Ethiopia, Portfolio"
+    />
+    <meta name="author" content="Fikadu Indrias" />
+    <meta name="theme-color" content="#0D0907" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Fikadu Indrias — Full-Stack Developer & Creative Digital Specialist" />
+    <meta
+      property="og:description"
+      content="Turning Ideas Into Powerful Digital Experiences. Modern web applications, engaging visual content, and digital solutions that help businesses grow."
+    />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Fikadu Indrias — Full-Stack Developer & Creative Digital Specialist" />
+    <meta
+      name="twitter:description"
+      content="Turning Ideas Into Powerful Digital Experiences."
+    />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Prevent theme flash -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('fikadu-theme');
+          if (saved === 'light') {
+            document.documentElement.classList.remove('dark');
+          } else {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Fikadu Indrias",
+        "jobTitle": "Full-Stack Developer & Creative Digital Specialist",
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "Arba Minch University"
+        },
+        "knowsAbout": [
+          "Full-Stack Web Development",
+          "React.js",
+          "Node.js",
+          "Express.js",
+          "NestJS",
+          "MySQL",
+          "Graphic Design",
+          "Video Editing",
+          "Digital Marketing",
+          "AI Solutions"
+        ]
+      }
+    </script>
+  </head>
+  <body class="bg-[#FFFBF7] text-[#23140B] dark:bg-[#0D0907] dark:text-white antialiased selection:bg-[#F97316]/30 selection:text-white">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
